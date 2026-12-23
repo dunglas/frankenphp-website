@@ -1,0 +1,42 @@
+hero:
+  title: "Hãy cùng kiến tạo những điều <strong class='text-green'>tuyệt vời</strong>!"
+  overtitle: "Cần hỗ trợ?"
+  content: "<a class='link !text-green-light hover:!text-purple hover:bg-green' href='https://les-tilleuls.coop/en'>Les-Tilleuls.coop</a>, đơn vị phát triển FrankenPHP, cung cấp nhiều nguồn lực chuyên sâu giúp ứng dụng của bạn nhanh hơn và đáng tin cậy hơn.<br /><br />Nếu bạn đang tìm kiếm sự đồng hành để thiết kế, xây dựng và nâng cấp hạ tầng của mình, bạn đã đến đúng nơi rồi đấy!"
+  button: "Liên hệ ngay!"
+migration:
+  title: "<strong class='text-green-dark'>Chuyển đổi</strong> ứng dụng của bạn sang FrankenPHP"
+  content: "Chúng tôi hỗ trợ chuyển đổi hạ tầng của bạn sang FrankenPHP và đào tạo đội ngũ sử dụng thành thạo. Điều này giúp tăng độ ổn định của hạ tầng và nâng cao năng suất làm việc. Hãy cùng lập kế hoạch chuyển đổi ngay hôm nay và đồng hành cùng đội ngũ của bạn trong suốt quá trình triển khai!"
+  button: "Bắt đầu ngay!"
+hosting:
+  title: "<strong class='text-green-dark'>Lưu trữ & vận hành</strong> dự án của bạn với FrankenPHP"
+  content: "Chúng tôi triển khai và quản trị ứng dụng PHP của bạn trên môi trường production, đảm nhận <strong>mọi công đoạn</strong>: giám sát, tăng cường bảo mật, nâng cấp, tối ưu hóa hiệu năng…<br /><br />Ngoài ra, chúng tôi có thể vận hành ứng dụng của bạn trên nền tảng đám mây phù hợp nhất với nhu cầu (Kubernetes, GCP, AWS…) hoặc trên máy chủ riêng (on-premise)."
+  button: "Kết nối với chúng tôi!"
+services:
+  title: "Đa dạng các dịch vụ chuyên sâu về <strong class='text-green-dark'>PHP</strong>"
+  content: "FrankenPHP được tài trợ bởi <a class='link' href='https://les-tilleuls.coop/en' target='_blank'>Les-Tilleuls.coop</a>, một công ty dịch vụ CNTT tại Pháp chuyên về API, thương mại điện tử, web và đám mây.<br /><br />Chúng tôi là tác giả của <a class='link' href='https://api-platform.com' target='_blank'>API Platform</a>, đồng duy trì Symfony, thành viên hội đồng cố vấn của PHP Foundation và đóng góp cho hơn 100 giải pháp mã nguồn mở (Laravel, Kubernetes, PM2, Go…)."
+  button: "Tìm hiểu thêm"
+go:
+  title: "Chúng tôi đam mê ngôn ngữ <strong class='text-green'>Go</strong>"
+  content: "Chúng tôi cũng là những người đóng góp tích cực cho hệ sinh thái Go. Chúng tôi đã xây dựng <a class='link !text-green-light hover:!text-purple hover:!bg-green' target='_blank' href='https://mercure.rocks'>Mercure</a>, một giao thức mở thời gian thực đơn giản cùng bản triển khai tham chiếu viết bằng Go, và <a class='link !text-green-light hover:!text-purple hover:!bg-green' target='_blank' href='https://vulcain.rocks'>Vulcain</a>, một giao thức mở cho các REST API nhanh và tối ưu theo hướng client-driven."
+further:
+  title: "Đi xa hơn cùng <strong class='text-green-dark'>Les-Tilleuls.coop</strong>"
+  subtitle: "Les-Tilleuls.coop còn cung cấp dịch vụ hỗ trợ chuyên biệt theo nhu cầu của bạn:"
+  content:
+    - title: "Phát triển web"
+      content: |
+        Khai thác tối đa sức mạnh của các framework hiện đại để xây dựng những trang web mạnh mẽ (Symfony, Laravel, Vue.js, Next.js…).
+    - title: "Đào tạo"
+      content: |
+        Nâng tầm kỹ năng cùng đội ngũ lập trình viên được chứng nhận của chúng tôi.
+    - title: "Tư vấn kỹ thuật"
+      content: |
+        Tự tin vượt qua mọi thách thức với dịch vụ tư vấn chiến lược thiết kế riêng cho nhu cầu của bạn.
+    - title: "Giải cứu dự án"
+      content: |
+        Chúng tôi đồng hành giải quyết các bài toán kỹ thuật phức tạp và những hệ thống web có yêu cầu cao.
+    - title: "Kiểm tra hiệu năng & bảo mật"
+      content: |
+        Đảm bảo hiệu năng và độ an toàn tối đa với các đợt kiểm tra (audit) chuyên sâu.
+    - title: "Thiết kế UX & đồ họa"
+      content: |
+        Kiến tạo trải nghiệm người dùng cuốn hút với chuyên môn thiết kế của chúng tôi.

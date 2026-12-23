@@ -1,0 +1,32 @@
+title: "<strong class='text-green-dark'>Bắt đầu</strong> ngay!"
+layout: partials/home/getting_started
+overtitle: "Một lệnh duy nhất để khởi chạy tất cả"
+dockerTab: "Docker"
+staticTab: "Hệ thống"
+docker: |
+  ```bash
+  # Phục vụ thư mục public/
+  docker run -v $PWD:/app/public \
+    -p 443:443/tcp -p 443:443/udp \
+    dunglas/frankenphp
+
+  # Chạy một script dòng lệnh
+  docker run -v $PWD:/app \
+    dunglas/frankenphp php script.php
+  ```
+standard: |
+  ```bash
+  # Cài đặt FrankenPHP trên Linux hoặc macOS
+  curl https://frankenphp.dev/install.sh | sh
+
+  # Hoặc trên Windows với PowerShell
+  irm https://frankenphp.dev/install.ps1 | iex
+
+  # Phục vụ thư mục public/
+  frankenphp php-server -r public/
+
+  # Chạy một script dòng lệnh
+  frankenphp php-cli script.php
+  ```
+content: |
+  Khởi chạy một máy chủ PHP chuẩn production chỉ với một dòng lệnh duy nhất!

@@ -1,0 +1,12 @@
+metadescription: "FrankenPHP là máy chủ ứng dụng hiện đại dành cho PHP (xây dựng trên nền Caddy) và là thư viện giúp nhúng trình thông dịch PHP vào các máy chủ web Go."
+metatitle: "FrankenPHP: máy chủ ứng dụng hiện đại cho PHP"
+language:
+  switch: Đổi ngôn ngữ
+edit: Chỉnh sửa trang này
+powered: Vận hành bởi
+footer:
+  owner: "Phát triển bởi %owner%, tác giả của %api-platform% và thành viên Core Team của %symfony%."
+  design: "Thiết kế bởi %designer%"
+  sponsor: "Tài trợ bởi %sponsor%"
+nav:
+  official: "Trang này được cộng đồng dịch và có thể chưa được cập nhật mới nhất. Xem <strong class='underline'>bản gốc tham chiếu</strong>."

@@ -1,0 +1,51 @@
+title: "Tổng quan về <strong class='text-green-dark'>FrankenPHP</strong>"
+overtitle: "Tính năng"
+content:
+  - image: "/img/box.svg"
+    title: "Khả năng mở rộng cao"
+    content: |
+      Tương thích với PHP 8.2+, hầu hết các PHP extension và mọi Caddy module.
+  - image: "/img/one.svg"
+    title: "Chỉ một dịch vụ duy nhất"
+    content: |
+      Thiết kế hướng tới sự tối giản: chỉ một dịch vụ, chỉ một tệp nhị phân! FrankenPHP không cần PHP-FPM mà sử dụng SAPI riêng được tinh chỉnh đặc biệt cho máy chủ web viết bằng Go.
+  - image: "/img/rocket.svg"
+    title: "Triển khai dễ dàng"
+    content: |
+      Ứng dụng Cloud Native được phân phối dưới dạng <a href="/vi/docs/docker/" class="link">Docker image</a>. Tương thích với Kubernetes và mọi nền tảng đám mây hiện đại. Bạn cũng có thể đóng gói ứng dụng PHP thành <a href="/vi/docs/embed/" class="link">một tệp nhị phân tĩnh độc lập, tự thực thi</a>.
+  - image: "/img/worker.svg"
+    title: "Chế độ worker"
+    content: |
+      <a href="/vi/docs/worker/" class="link">Khởi động ứng dụng một lần duy nhất</a> và giữ sẵn trong bộ nhớ! Sẵn sàng xử lý các request đến chỉ trong vài mili giây.
+  - image: "/img/bulb.svg"
+    title: "103 Early Hints"
+    content: |
+      <a href="/vi/docs/early-hints/" class="link">Early Hints</a> là tính năng hiện đại của nền tảng web giúp cải thiện <a href="https://blog.cloudflare.com/early-hints/" target="_blank" rel="noreferrer noopener" class="link">thời gian tải trang web lên tới 30%</a>. FrankenPHP là PHP SAPI duy nhất hỗ trợ Early Hints!
+  - image: "/img/clock.svg"
+    title: "Thời gian thực (Real-time)"
+    content: |
+      Tích hợp sẵn <a href="https://mercure.rocks" target="_blank" rel="noreferrer noopener" class="link">Mercure</a> hub. Gửi sự kiện từ ứng dụng PHP tới mọi trình duyệt đang kết nối — chúng sẽ nhận ngay dữ liệu dưới dạng sự kiện JavaScript!
+  - image: "/img/zip.svg"
+    title: "Nén Brotli, Zstandard và Gzip"
+    content: |
+      Các định dạng nén hiện đại được hỗ trợ sẵn ngay từ đầu.
+  - image: "/img/log.svg"
+    title: "Ghi log có cấu trúc"
+    content: |
+      Mang lại định dạng rõ ràng và chi tiết hơn cho hệ thống ghi log của bạn.
+  - image: "/img/metrics.svg"
+    title: "Metrics Prometheus và tracing"
+    content: |
+      Tích hợp sẵn <a href="https://caddyserver.com/docs/metrics" target="_blank" rel="noreferrer noopener" class="link">hỗ trợ Prometheus</a>!
+  - image: "/img/http.svg"
+    title: "HTTP/2 & HTTP/3"
+    content: |
+      Hỗ trợ gốc cho HTTPS, HTTP/2 và **HTTP/3**.
+  - image: "/img/https.svg"
+    title: "HTTPS tự động"
+    content: |
+      Tự động tạo, gia hạn và thu hồi chứng chỉ HTTPS.
+  - image: "/img/reload.svg"
+    title: "Tải lại êm ái (Graceful reload)"
+    content: |
+      Triển khai ứng dụng không gián đoạn (zero downtime) nhờ cơ chế tải lại êm ái.
