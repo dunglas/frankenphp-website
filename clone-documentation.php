@@ -71,6 +71,11 @@ function fixLinks($content, $lang = "en")
             return "[$textLink]($url)";
         }
 
+        // SECURITY.md has no page on the website
+        if (preg_match('#^(\.\./)+SECURITY\.md$#', $url)) {
+            return "[$textLink](https://github.com/php/frankenphp/blob/main/SECURITY.md)";
+        }
+
         // Normalize URL
         if (preg_match('/^docs/', $url) || !preg_match('/^http/', $url)) {
             [$url, $fragment] = array_pad(explode('#', $url, 2), 2, null);
