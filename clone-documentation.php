@@ -73,6 +73,7 @@ function fixLinks($content, $lang = "en")
 
         // Normalize URL
         if (preg_match('/^docs/', $url) || !preg_match('/^http/', $url)) {
+            [$url, $fragment] = array_pad(explode('#', $url, 2), 2, null);
             $url = preg_replace('/^docs/', '/docs', $url); // Ensure leading /docs
             $url = str_replace('.md', '', $url); // Remove .md extension
             $url = strpos($url, '/') === 0 ? "/docs$url" : "/docs/$url"; // Ensure correct path
@@ -80,6 +81,9 @@ function fixLinks($content, $lang = "en")
             // Add trailing slash if it's not a file
             if (!str_ends_with($url, '/') && !str_contains($url, '.')) {
                 $url .= '/';
+            }
+            if ($fragment !== null) {
+                $url .= "#$fragment";
             }
         }
         // Remove base domain if present
@@ -102,8 +106,7 @@ function fixLinks($content, $lang = "en")
 
     // Clean up unwanted patterns
     $content = preg_replace('#/docs/docs(/|$)#', '/docs$1', $content);
-    $content = preg_replace('#/docs/\.\./\##', '/docs#', $content);
-    $content = preg_replace('#/docs/README\#([^/]+)/#', '/docs#$1', $content);
+    $content = preg_replace('#/docs/(?:\.\.|README)/\##', '/docs/#', $content);
 
     return $content;
 }
