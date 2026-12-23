@@ -48,8 +48,7 @@ function deleteDirectory($dir)
 // Function to delete ".md" at the end of the links and add /docs prefix when necessary
 function fixLinks($content, $lang = "en")
 {
-    // Match code before links, so Go generics like Type[any](args) aren't misread as Markdown links
-    // this is what turned unsafe.Pointer(arr) into /docs/unsafe.Pointer(arr) previously.
+    // Match code first: Go generics like Type[any](args) look like Markdown links
     $pattern = '/(```.*?```|`[^`\n]+`)|' . LINK_PATTERN . '/s';
 
     $content = preg_replace_callback($pattern, function ($matches) {
