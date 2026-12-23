@@ -1,0 +1,30 @@
+title: Chế độ <strong class="text-green-dark">worker</strong>
+overtitle: Giúp ứng dụng PHP của bạn nhanh hơn bao giờ hết!
+content:
+  - title: "Script worker"
+    content: |
+      Khởi động ứng dụng một lần duy nhất và **giữ sẵn trong bộ nhớ**!
+  #- title: "Seamless"
+  #  content: |
+  #    Process incoming requests **without having to boot your app again**
+  - title: "Trực tiếp"
+    content: |
+      Được hỗ trợ gốc bởi Symfony, API Platform, Laravel...
+  - title: "Đơn giản"
+    content: |
+      Dùng thẳng các biến siêu toàn cục quen thuộc: **không cần PSR-7**.
+  - title: "Nhanh chóng"
+    content: |
+      Theo <a href="https://github.com/dunglas/frankenphp-demo/tree/main/benchmark" target="_blank" rel="noreferrer noopener" class="link">kết quả benchmark của chúng tôi</a>, **nhanh gấp 3,5 lần PHP-FPM** trên ứng dụng API Platform.
+  - title: "Hiệu quả"
+    content: |
+      FrankenPHP được viết bằng **Go** và **C**, tận dụng sức mạnh đặc trưng của Go: goroutine!
+  - title: "Tùy chọn linh hoạt"
+    content: |
+      Ứng dụng của bạn vẫn chạy nguyên trạng ngay cả khi chưa tương thích với chế độ worker.
+  - title: "Triển khai gọn nhẹ"
+    content: |
+      Chạy ngay trong cùng tiến trình: một tệp nhị phân duy nhất, **không cần dịch vụ bên ngoài**.
+  - title: "Theo dõi tệp (Watcher)"
+    content: |
+      Tự động khởi động lại worker **mỗi khi mã nguồn của bạn thay đổi**.

@@ -1,0 +1,18 @@
+title: PHP <strong class="text-green-dark">hiện đại</strong> hơn bao giờ hết!
+overtitle: "Sẵn sàng cho tương lai?"
+link:
+  text: "Thử ngay"
+  url: "/docs/"
+content:
+  - >
+    Sử dụng trình thực thi PHP chính thức được nhúng trực tiếp trong máy chủ web hiện đại hàng đầu: **[Caddy](https://caddyserver.com)**
+  - >
+    Hỗ trợ gốc cho HTTP/1.1, HTTP/2 và **HTTP/3**
+  - >
+    Tự động cấp phát và gia hạn chứng chỉ **HTTPS** (Let's Encrypt hoặc ZeroSSL)
+  - >
+    Sao chép các tệp PHP vào thư mục gốc web (document root) — thế là xong!
+  - >
+    [Tạo các tệp nhị phân **độc lập**, tự thực thi và không cần thư viện phụ thuộc](/vi/docs/embed/) cho ứng dụng web PHP và các công cụ dòng lệnh của bạn.
+  - >
+    Các PHP extension phổ biến, bao gồm **OPcache** và **XDebug**, đều được hỗ trợ gốc!

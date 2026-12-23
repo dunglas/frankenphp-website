@@ -301,7 +301,7 @@ if (!$githubKey) {
 
 $repoURL = "https://$githubKey@github.com/php/frankenphp.git";
 
-const languages = ["en", "cn", "es", "fr", "tr", "ru", "ja", "pt-br", "it"];
+const languages = ["en", "cn", "es", "fr", "tr", "ru", "ja", "pt-br", "it", "vi"];
 
 foreach (languages as $l) {
     generateLangDocumentation($repoURL, $l);

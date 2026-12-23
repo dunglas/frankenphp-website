@@ -1,0 +1,13 @@
+title: Cấu hình <strong class="text-green-dark">đơn giản</strong> hơn bao giờ hết!
+overtitle: "Nhanh như chớp"
+code: |
+    ```caddyfile
+    localhost {
+        # Bật nén response (tùy chọn)
+        encode zstd br gzip
+        # Thực thi các tệp PHP trong thư mục hiện tại và phục vụ tệp tĩnh
+        php_server
+    }
+    ```
+content: |
+  Chỉ 3 dòng cấu hình là tất cả những gì bạn cần để khởi chạy một máy chủ PHP chuẩn production (HTTPS tự động, HTTP/3, nén zstd...), vận hành trên nền [Caddy](https://caddyserver.com).
